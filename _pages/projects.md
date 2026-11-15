@@ -6,7 +6,7 @@ layout: archive
 classes: page--features
 author_profile: true
 description: "Selected system-level integrations across quantum and HPC, plus independent software systems, with GitHub repositories and public coverage links."
-modified: 2026-10-23
+modified: 2026-10-24
 redirect_from:
   - /projects.html
 ---
@@ -76,6 +76,16 @@ redirect_from:
 </div>
 
 <h2 id="personal-projects" class="archive__subtitle">Personal Projects</h2>
+
+<div class="list__item">
+  <article class="archive__item">
+    <h2 class="archive__item-title"><a href="/posts/2026/10/nrk-on-an-older-lg-tv/">NRK TV and Radio on an Older LG TV</a></h2>
+    <p class="archive__item-excerpt">A private webOS app to make NRK usable with the TV remote, adapting modern JavaScript and layouts to an older LG TV. News browsing and Radio have passed household TV checks; login and authenticated live TV remain pending.</p>
+    <p class="archive__item-actions">
+      <a href="/posts/2026/10/nrk-on-an-older-lg-tv/" class="btn btn--primary btn--small">Project notes and resources</a>
+    </p>
+  </article>
+</div>
 
 <div class="list__item">
   <article class="archive__item">

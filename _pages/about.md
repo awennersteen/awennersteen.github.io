@@ -4,10 +4,14 @@ title: "Aleksander Wennersteen"
 seo_title: "Aleksander Wennersteen | Quantum-Centric HPC"
 profile_page: true
 search_image: /images/awennersteen.jpg
+seo_image: /images/awennersteen-home-social.jpg
+seo_image_width: 1200
+seo_image_height: 629
+seo_image_alt: "Portrait of Aleksander Wennersteen"
 excerpt: "< Quantum | Software | Machine Learning > engineer/technical lead based in Madrid"
 description: "Physicist turned software engineer working across quantum computing, AI, and HPC. Technical lead for quantum-centric HPC at Pasqal, based in Madrid."
 author_profile: true
-modified: 2026-10-23
+modified: 2026-11-15
 redirect_from: 
   - /about/
   - /about.html
@@ -74,7 +78,7 @@ For example, I have tried to apply them to areas like TravelTech and PropTech.
 
 |  |  |  |
 |--------|--------|--------|
-| [SC26: QRMI Tutorial, SFWM Panel, and Exhibitor Talk (Chicago)](/talks/2026-11-15-SC26/) | 11/15-11/17/2026 |  |
+| [SC26: QRMI Tutorial, SFWM Panel, Exhibitor Talk, and openQSE Demo (Chicago)](/talks/2026-11-15-SC26/) | 11/15-11/18/2026 | Pasqal booth #5232 |
 | [Munich Quantum Software Forum (Munich)](/talks/2026-10-14-MQSF/) | 10/15/2026 | [Program](https://munich-quantum-software.github.io/mqsf/2026/program/#aleksander-details) |
 | [IEEE Quantum Week 2026 (Toronto)](./talks/2026-09-15-IEEE-QCE26/) | 09/15-09/16/2026 | [Quantum Zeitgeist coverage](https://quantumzeitgeist.com/quantum-hpc-integration-ieee-quantum-week-2026/#schedulers-licences-and-reservations) |
 | [OCP EMEA Summit (Barcelona)](./talks/2026-04-30-OCP-EMEA/) | 04/30/2026 | [Recording](https://youtu.be/Dmtd9GP0Fcw?is=1OzRWzTgTA91wLzs) |
