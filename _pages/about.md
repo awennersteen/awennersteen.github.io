@@ -11,7 +11,7 @@ seo_image_alt: "Portrait of Aleksander Wennersteen"
 excerpt: "< Quantum | Software | Machine Learning > engineer/technical lead based in Madrid"
 description: "Physicist turned software engineer working across quantum computing, AI, and HPC. Technical lead for quantum-centric HPC at Pasqal, based in Madrid."
 author_profile: true
-modified: 2026-11-15
+modified: 2026-11-17
 redirect_from: 
   - /about/
   - /about.html
@@ -53,6 +53,7 @@ For example, I have tried to apply them to areas like TravelTech and PropTech.
 
 |  |  |
 |--------|--------|
+| [Enabling hybrid GPU–QPU workflows with Slurm HRES and Pasqal QPUs](https://www.pasqal.com/blog/enabling-hybrid-gpu-qpu-workflows-with-slurm-hres-and-pasqal-qpus/) | Scheduling QPU access through Slurm HRES and QRMI, with workflows from GPU emulation to QPU execution. Pasqal blog · co-authored with Thomas Badts. |
 | [Quantum enhances the HPC stack](https://www.pasqal.com/blog/quantum-enhances-the-hpc-stack/) | Making QPUs usable within HPC environments, from resource management to hybrid workflows. Pasqal blog · co-authored with Lucia Garbini. |
 | [What actually turns an LLM into an agent?](./posts/2026/08/what-actually-turns-an-llm-into-an-agent/) | A bottom-up look at the small harness that turns an LLM's tool calls into an agent that can act, observe results, and repeat. |
 | [Recreating Gandalf by Lakera](./posts/2024/07/gandalf/) | Rebuilding Lakera's Gandalf prompt-injection game with a plain LLM to make failure modes concrete and highlight input/output controls. |
@@ -78,7 +79,7 @@ For example, I have tried to apply them to areas like TravelTech and PropTech.
 
 |  |  |  |
 |--------|--------|--------|
-| [SC26: QRMI Tutorial, SFWM Panel, Exhibitor Talk, and openQSE Demo (Chicago)](/talks/2026-11-15-SC26/) | 11/15-11/18/2026 | Pasqal booth #5232 |
+| [Supercomputing SC26 (Chicago)](/talks/2026-11-15-SC26/) | 11/15-11/18/2026 | Pasqal booth #5232 |
 | [Munich Quantum Software Forum (Munich)](/talks/2026-10-14-MQSF/) | 10/15/2026 | [Program](https://munich-quantum-software.github.io/mqsf/2026/program/#aleksander-details) |
 | [IEEE Quantum Week 2026 (Toronto)](./talks/2026-09-15-IEEE-QCE26/) | 09/15-09/16/2026 | [Quantum Zeitgeist coverage](https://quantumzeitgeist.com/quantum-hpc-integration-ieee-quantum-week-2026/#schedulers-licences-and-reservations) |
 | [OCP EMEA Summit (Barcelona)](./talks/2026-04-30-OCP-EMEA/) | 04/30/2026 | [Recording](https://youtu.be/Dmtd9GP0Fcw?is=1OzRWzTgTA91wLzs) |
