@@ -6,7 +6,7 @@ layout: archive
 classes: page--features
 author_profile: true
 description: "Selected system-level integrations across quantum and HPC, plus independent software systems, with GitHub repositories and public coverage links."
-modified: 2026-10-24
+modified: 2026-11-28
 redirect_from:
   - /projects.html
 ---
@@ -121,6 +121,7 @@ redirect_from:
   <article class="archive__item">
     <h2 class="archive__item-title">QRMI (Quantum Resource Management Interface)</h2>
     <p class="archive__item-excerpt">QPUs were often treated as special-case devices in HPC operations. I helped build QRMI and the Slurm/SPANK integration path so quantum hardware can be scheduled like other shared resources. This opened a practical route for CPU-GPU-QPU workflows in real environments.</p>
+    <p>QRMI won the <a href="https://www.hpcwire.com/2026-readers-editors-choice-best-qc-integration-with-hpc-ai/">2026 HPCwire Readers’ Choice award for Best QC Integration with HPC/AI</a>, announced at SC26. See my <a href="/talks/2026-11-15-SC26/">SC26 notes</a> for the award, Slurm HRES work, tutorial, and openQSE demo.</p>
     <p>For context on the IBM collaboration behind this work, see <a href="https://sifted.eu/articles/pasqal-ibm-partnership-quantum-news">Sifted’s report on the IBM–Pasqal quantum-centric supercomputing partnership</a> (June 6, 2024).</p>
     <p class="archive__item-actions">
       <a href="https://github.com/qiskit-community/qrmi" class="btn btn--small">QRMI GitHub</a>
